@@ -1,6 +1,6 @@
 const INFO = {
 	main: {
-		title: "Masyitha Fahra Nabila Portofolio",
+		title: "Masyitha Fahra Nabila's Portofolio",
 		name: "Masyitha Fahra Nabila",
 		email: "masyithafahra@gmail.com",
 		logo: process.env.PUBLIC_URL + "/logo.jpeg",
