@@ -1,6 +1,6 @@
 const INFO = {
 	main: {
-		title: "masyitha's Portofolio",
+		title: "Masyitha Fahra Nabila | Web Developer & Data Analyst",
 		name: "Masyitha Fahra Nabila",
 		email: "masyithafahra@gmail.com",
 		logo: process.env.PUBLIC_URL + "/logo.jpeg",
@@ -14,19 +14,19 @@ const INFO = {
 	homepage: {
 		title: "Web Developer | Data & Analytics Enthusiast",
 		description:
-			"Bachelor graduate in Informatics Engineering with a background in web application development using Laravel, along with experience building and testing API integrations using Postman to efficiently connect front-end and back-end systems. I deepened my interest in data through my final project, Aspect-Based Sentiment Analysis (ABSA) on an Internet Service Provider company, where I applied a BERT model and clause segmentation mechanism to analyze customer opinions more accurately and thoroughly. This combination of technical skills in web development and data analysis shapes my career interest in web development and data visualization. I am ready to bring these skills into a professional environment and continue growing within this dynamic industry.",
+			"Informatics Engineering graduate who builds full-stack web applications with Laravel, React, and Next.js, and turns unstructured data into clear insights. My final project, ISPLens, analyzes 5,116 Instagram comments across 8 service aspects using BERT, and led to an IEEE Xplore-indexed paper presented at IES 2026.",
 	},
 
 	about: {
 		title: "I'm Masyitha Fahra Nabila",
 		description:
-			"Informatics Engineering graduate with a background in web application development using Laravel and API integration. My interest in data grew through my final project — an Aspect-Based Sentiment Analysis using BERT to understand customer opinions more accurately. Now looking to bring both web development and data skills into a professional environment where I can keep growing.",
+			"Informatics Engineering graduate from PENS with hands-on experience in full-stack web development, REST API integration, and database design. My interest in data grew through my final project, an Aspect-Based Sentiment Analysis system using BERT that raised sentiment F1-score from 0.67 to 0.96. I enjoy turning business questions into working systems, and I'm looking to bring both web development and data skills into a professional environment where I can keep growing.",
 	},
 
 	articles: {
 		title: "Every step has shaped how I think, lead, and build.",
 		description:
-			"A collection of moments that shaped my growth — from internships and leadership roles to academic milestones.",
+			"A collection of moments that shaped my growth, from internships and leadership roles to academic milestones.",
 	},
 
 	projects: [
@@ -34,7 +34,7 @@ const INFO = {
 		{
 			title: "ISPLens (Final Project)",
 			description:
-				"Aspect-Based Sentiment Analysis system that analyzes customer opinions about Indonesian ISPs scraped from Instagram. Built with a custom conjunction-based segmentation to detect multiple aspects and sentiments within a single sentence, plus an interactive Next.js dashboard for visualizing results.",
+				"Aspect-Based Sentiment Analysis system that analyzes 5,116 Instagram comments about Indonesian ISPs across 8 service aspects. A conjunction-based segmentation method separates mixed opinions in a single comment, raising sentiment F1 from 0.67 to 0.96. Results are presented in an interactive Next.js dashboard.",
 			logo: process.env.PUBLIC_URL + "/nextjs.png",
 			linkText: "View Project",
 			link: "https://github.com/Punyasyitha/isplens",
@@ -52,7 +52,7 @@ const INFO = {
 		{
 			title: "SafeShield (Final Project)",
 			description:
-				"Campus reporting system for sexual harassment and assault cases, designed to make the process safe, confidential, and easy to navigate for victims. Features include a trauma-informed reporting flow, status tracking, educational modules on rights and procedures (PPKS), and campus SSO integration.",
+				"Campus reporting system for sexual harassment and assault cases, designed to make the process safe, confidential, and easy to navigate for victims. Features 2 user roles, a 5-stage status tracker, educational modules on rights and procedures (PPKS), and integration with the campus Oracle database via API. Co-registered as an official copyright (HAKI, 2025).",
 			logo: process.env.PUBLIC_URL + "/laravel.png",
 			linkText: "View Project",
 			link: "https://up2k.pens.ac.id/",
@@ -61,7 +61,7 @@ const INFO = {
 		{
 			title: "MSJ Rekap Tagihan (Internship)",
 			description:
-				"Laravel-based system that automates bill recap report and receipt transaction recording for a company's administration. Features automatic tax and total billing calculations, plus a built-in link to official tax exchange rates.",
+				"Laravel-based billing system built during an internship at PT Multi Spunindo Jaya Tbk. It replaces manual, scattered records with automatic tax and total calculation, plus receipt mutation and reporting features, and includes a built-in link to official tax exchange rates. Database schema designed from scratch.",
 			logo: process.env.PUBLIC_URL + "/laravel.png",
 			linkText: "View Project",
 			link: "https://devxampp8.spunindo.com/msjrekaptagihan/login",
@@ -70,7 +70,7 @@ const INFO = {
 		{
 			title: "Ready2Go (Group Project)",
 			description:
-				"Ready2Go is a mobile app that helps hikers split trip costs and camping necessities fairly among group members. As Front-End Developer, I turned Figma designs into functional screens using Dart and built the landing page with React JS.",
+				"Ready2Go is a mobile app that helps hikers split trip costs and camping necessities fairly among group members. As Front-End Developer in a 7-member team, I turned Figma designs into functional screens using Dart and built the landing page with React JS.",
 			logo: process.env.PUBLIC_URL + "/react.png",
 			linkText: "View Project",
 			link: "https://play.google.com/store/apps/details?id=com.a2.ready2go",
