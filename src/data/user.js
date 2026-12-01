@@ -14,7 +14,7 @@ const INFO = {
 	homepage: {
 		title: "Web Developer | Data & Analytics Enthusiast",
 		description:
-			"Informatics Engineering graduate who builds full-stack web applications with Laravel, React, and Next.js, and turns unstructured data into clear insights. My final project, ISPLens, analyzes 5,116 Instagram comments across 8 service aspects using BERT, and led to an IEEE Xplore-indexed paper presented at IES 2026.",
+			"Bachelor graduate in Informatics Engineering with a background in web application development using Laravel, along with experience building and testing API integrations using Postman to efficiently connect front-end and back-end systems. I deepened my interest in data through my final project, Aspect-Based Sentiment Analysis (ABSA) on an Internet Service Provider company, where I applied a BERT model and clause segmentation mechanism to analyze customer opinions more accurately and thoroughly. This combination of technical skills in web development and data analysis shapes my career interest in web development and data visualization. I am ready to bring these skills into a professional environment and continue growing within this dynamic industry.",
 	},
 
 	about: {
